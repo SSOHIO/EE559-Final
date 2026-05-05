@@ -1,0 +1,6 @@
+numpy
+typing
+PIL
+matplotlib
+scikit-learn
+torch == 2.9.1
